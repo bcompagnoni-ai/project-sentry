@@ -1,6 +1,17 @@
+# Environments & Credentials
+env/
 venv/
+.env
 sentry-env/
-*.log
+
+# Binary Models & Data Matrices
+*.pkl
+*.csv
 *.db
+
+# Live Infrastructure Telemetry Logs
+*.log
+*.log.*
+.Trash-1000/
 __pycache__/
 .DS_Store
