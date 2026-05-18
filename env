@@ -1,0 +1,14 @@
+# --- PERSONAL IDENTIFIERS ---
+HOME_IP=172.56.96.106
+VPS_USER=jasper
+
+# --- SERVER PATHS ---
+LOG_PATH=/var/log/apache2/access.log
+
+# --- SECURITY & API SECRETS ---
+# This is a placeholder secret for Phase 2 API security
+SENTRY_API_KEY=my_secret_key_2026
+
+# --- NETWORK INFO ---
+# The interface we identified via 'ip link show'
+NET_INTERFACE=ens192
